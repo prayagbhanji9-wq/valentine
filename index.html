@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Handwritten Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Parthvi 💖</title>
+
+  <!-- Elegant Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="music" src="song.mp3" preload="auto"></audio>
+
+<!-- HOME SCREEN -->
+<div class="home" id="question">
+  <h1 id="typeText"></h1>
+  <p class="subtitle">I’ve been meaning to ask you something…</p>
+
+  <div class="buttons">
+    <button id="yes">YES ❤️</button>
+    <button id="no">NO 😝</button>
+  </div>
+</div>
+
+<!-- VIDEO + LETTER SCREEN -->
+<div class="video-screen hidden" id="love">
+
+  <!-- Background Video -->
+  <video autoplay muted loop playsinline id="bgVideo">
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Love Letter -->
+  <div class="letter handwritten">
+    <h1>I knew it, Parthvu 😚💖</h1>
+
+    <p>
+      From the moment you came into my life,  
+      everything felt warmer, softer, and more beautiful.
+    </p>
+
+    <p>
+      Loving you feels natural — like something  
+      my heart has always known how to do.
+    </p>
+
+    <p>
+      I don’t know what the future holds,  
+      but I know I want every version of it with you.
+    </p>
+
+    <p class="signature">
+      Forever yours ❤️
+    </p>
+  </div>
+
+  <!-- FINAL ENDING MESSAGE -->
+  <div class="final-love hidden" id="finalLove">
+    I love you Cartoon 💋❤️
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<div class="fade-black" id="fadeBlack"></div>
+</body>
+</html>
